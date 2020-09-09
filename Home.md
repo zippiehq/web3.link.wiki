@@ -1,7 +1,7 @@
 # Zippie pages (Interplanetary Decentralised Pages)
 
 * Pages must start with `<!DOCTYPE html>`
-* Must contain a `<html>` tag with a 'idp' attribute or '🌎 ' attribute
+* Must contain a `<html>` tag with a `idp` attribute or `🌎 ` attribute
 * Must contain` <meta charset="utf-8" /> `in HEAD tag as first thing
 * Must contain `<script async src="/v0.idp-framework.eth/main.js"></script>` in beginning of HEAD after the <meta
 * All CSS must be inlined
