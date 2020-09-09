@@ -1,4 +1,4 @@
-= Zippie pages (Interplanetary Decentralised Pages) =
+# Zippie pages (Interplanetary Decentralised Pages)
 
 * Pages must start with <!DOCTYPE html>
 * Must contain a <html> tag with a 'idp' attribute or '🌎 ' attribute
